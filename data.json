@@ -1,4 +1,146 @@
 {
+ "updated": "12h15 ngày 10/12/2026",
+ "prev": {
+  "x": 269,
+  "updated": "11h50 ngày 10/12/2026"
+ },
+ "schools": [
+  "MN Yên Thọ 1",
+  "MN Yên Thọ 2",
+  "TH Yên Thọ 1",
+  "TH Yên Thọ 2",
+  "THCS Yên Thọ 1",
+  "THCS Yên Thọ 2"
+ ],
+ "classes": [
+  {
+   "s": "MN Yên Thọ 1",
+   "c": "Nhà trẻ D2",
+   "t": "Lê Thị Hường",
+   "x": 18,
+   "y": 18,
+   "at": "10:50 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "3-4 tuổi C1",
+   "t": "Nguyễn Thị Lan",
+   "x": 33,
+   "y": 33,
+   "at": "11:41 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "3-4 tuổi C4",
+   "t": "Nguyễn Thị Tố Loan",
+   "x": 36,
+   "y": 36,
+   "at": "12:03 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "5 tuổi A1",
+   "t": "Lê Thị Vượng",
+   "x": 25,
+   "y": 25,
+   "at": "11:41 10/12"
+  },
+  {
+   "s": "MN Yên Thọ 2",
+   "c": "5-6 tuổi A2",
+   "t": "Nguyễn Thị Hồng Tươi",
+   "x": 26,
+   "y": 26,
+   "at": "11:39 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "1A3",
+   "t": "",
+   "x": 27,
+   "y": 27,
+   "at": "11:42 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "1A7",
+   "t": "Trương Thị Hải",
+   "x": 19,
+   "y": 19,
+   "at": "11:47 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "3A5",
+   "t": "Trương Thị Hiền",
+   "x": 29,
+   "y": 32,
+   "at": "10:52 10/12"
+  },
+  {
+   "s": "TH Yên Thọ 1",
+   "c": "5A2",
+   "t": "",
+   "x": 25,
+   "y": 30,
+   "at": "09:59 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 1",
+   "c": "6A",
+   "t": "",
+   "x": 23,
+   "y": 38,
+   "at": "10:01 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "6C",
+   "t": "Lê Văn Tứ",
+   "x": 14,
+   "y": 34,
+   "at": "10:46 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "6D",
+   "t": "",
+   "x": 13,
+   "y": 34,
+   "at": "09:37 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "8B",
+   "t": "",
+   "x": 13,
+   "y": 36,
+   "at": "09:32 10/12"
+  },
+  {
+   "s": "THCS Yên Thọ 2",
+   "c": "9A",
+   "t": "Bùi Thị Hương",
+   "x": 23,
+   "y": 38,
+   "at": "11:40 10/12"
+  }
+ ],
+ "flags": [
+  {
+   "s": "MN Yên Thọ 2",
+   "msg": "Lớp 3-4 Tuổi C3 Trường Mầm Non Yên Thọ 2 phân hiệu Yên Lạc, có 41/31 hs có phụ huynh đã cài TKAS.",
+   "why": "Số đã tích hợp (41) lớn hơn sĩ số (31), chưa đưa vào bảng.",
+   "at": "10:50 10/12"
+  },
+  {
+   "s": "",
+   "msg": "Báo cáo lớp D1 cài đặt thêm được 3 phụ huynh nữa ạ",
+   "why": "Không ghi tên trường, không có tổng số đã cài và sĩ số; chưa đưa vào bảng.",
+   "at": "11:34 10/12"
+  }
+ ]
+}{
  "updated": "11h50 ngày 10/12/2026",
  "prev": {
   "x": 191,
